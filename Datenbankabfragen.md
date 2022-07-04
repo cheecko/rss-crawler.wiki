@@ -21,8 +21,38 @@ prefix orga:         <https://bmake.th-brandenburg.de/orga/>
 ```
 SELECT * WHERE { 
    ?podcast a schema:PodcastSeries ;  
-> > > schema:name ?name ; 
-> > > schema:genre ?genre . 
+              schema:name ?name ; 
+              schema:genre ?genre . 
 }  
 ORDER BY ?genre
+```
+
+2. Neuste Podcastfolge
+
+```
+SELECT ?serName ?epiName ?datum1  
+WHERE {  
+   ?uri a   schema:PodcastEpisode ;   
+            schema:isPartOf ?isPartOf ;  
+schema:name ?epiName ;    
+            schema:datePublished ?datum1 .  
+  filter not exists {  
+  	?uri2 a schema:PodcastEpisode ;   
+        schema:datePublished ?datum2 .  
+  	filter (?datum2 > ?datum1)   
+  }  
+  ?isPartOf schema:name ?serName .   
+}   
+```
+
+3. Alle Podcasts bis auf True Crime und Familienfreundlich
+
+```
+SELECT distinct ?name WHERE { 
+   ?uri a schema:PodcastSeries ;  
+          schema:name ?name ; 
+          schema:genre ?genre ; 
+          schema:isFamilyFriendly ?friendly . 
+    FILTER(?genre !=  "True Crime" && ?friendly = "true"^^xsd:boolean)  
+} 
 ```

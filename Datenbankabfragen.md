@@ -1,6 +1,7 @@
 Um die Suche zu verbessern, haben wir 3 Testfälle erarbeitet.
 
 Für alle Abfragen folgende Prefixes:
+
 `
 prefix schema:       <https://schema.org/> 
 prefix rdf:          <[http://www.w3.org/1999/02/22-rdf-syntax-ns#](http://www.w3.org/1999/02/22-rdf-syntax-ns)> 
@@ -13,11 +14,11 @@ prefix pers:         <https://bmake.th-brandenburg.de/pers/>
 prefix orga:         <https://bmake.th-brandenburg.de/orga/> `
 
 1. Podcast nach Genre geordnet
+
 `
 SELECT * WHERE { 
    ?podcast a schema:PodcastSeries ;  
 schema:name ?name ; 
             schema:genre ?genre . 
 }  
-
 ORDER BY ?genre`

@@ -14,10 +14,9 @@ prefix orga:         <https://bmake.th-brandenburg.de/orga/>```
 
 1. Podcast nach Genre geordnet
 
-`
-SELECT * WHERE { 
+```SELECT * WHERE { 
    ?podcast a schema:PodcastSeries ;  
 schema:name ?name ; 
             schema:genre ?genre . 
 }  
-ORDER BY ?genre`
+ORDER BY ?genre```

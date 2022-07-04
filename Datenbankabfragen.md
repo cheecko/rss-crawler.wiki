@@ -3,6 +3,7 @@ Um die Suche zu verbessern, haben wir 3 Testfälle erarbeitet.
 Für alle Abfragen folgende Prefixes:
 
 `prefix schema:       <https://schema.org/>`
+
 `prefix rdf:          <[http://www.w3.org/1999/02/22-rdf-syntax-ns#](http://www.w3.org/1999/02/22-rdf-syntax-ns)> `
 `prefix rdfs:         <[http://www.w3.org/2000/01/rdf-schema#](http://www.w3.org/2000/01/rdf-schema)> `
 

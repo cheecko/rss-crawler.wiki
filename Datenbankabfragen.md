@@ -12,7 +12,9 @@ prefix spotify:      <https://bmake.th-brandenburg.de/spotify/>
 prefix pers:         <https://bmake.th-brandenburg.de/pers/> 
 prefix orga:         <https://bmake.th-brandenburg.de/orga/>```
 
+
 1. Podcast nach Genre geordnet
+
 
 ```SELECT * WHERE { 
    ?podcast a schema:PodcastSeries ;  

@@ -9,7 +9,6 @@ Notiz:
 In Code steht hardgescodede Daten, weil machen Daten nicht automatische durch die Skript erstellt werden. Nachdem die Turtle Datei erstellt hat, muss in Paar Stelle angepasst werden
 
 Hier ist ein Konzept von unsere Podcast Spotify Klasse Hierarchie
-
 https://github.com/cheecko/rss-crawler/blob/master/Podcast_Spotify_Class_Hierarchy.pdf
 
 Hier ist die Turtle Datei

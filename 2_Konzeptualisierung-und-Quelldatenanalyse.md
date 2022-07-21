@@ -7,7 +7,7 @@ https://github.com/cheecko/rss-crawler/blob/master/Podcast_Spotify_Class_Hierarc
 Quelldatenanalyse:
 
 | Daten | Zuverlässigkeit / stabil | Unzuverlässig | Nutzerabhängige Daten |
-| -------- | -------- | -------- |
+| -------- | -------- | -------- | -------- |
 | Genre |    |   | x |
 | Host:name   | Inhalt   | Inhalt   | Inhalt   |
 | Titel | Inhalt   | Inhalt   | Inhalt   |

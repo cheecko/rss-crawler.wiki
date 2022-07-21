@@ -1,15 +1,35 @@
-Die Skript hat 2 Funktionen:
-- Zum Lesen die Daten von bestimmten RSS Feed
-Die Skript verwendet rss-parser Biliothek (https://www.npmjs.com/package/rss-parser) zur Umwandlung von RSS-XML-Feeds in JavaScript-Objekte (JSON). Danach werden die Daten gefiltert und in neuen JSON Datei (podcast.json) gespeichert.
+# Datentransformation
+Für die Transformation der Daten wurde uns die Umsetzung freigestellt. Eine Empfehlung war die Textkettenfunktion in Excel, die wir auch zu Anfang in betracht gezogen haben. Die Daten konnten idealerweise aus den RSS-Feed ausgelesen werden. Dieser liegt im XML Format vor, welches von Maschinen und Menschen sehr gut lesbar ist und für den Austausch strukturierter Daten genutzt wird.
+ 
+Das Skript besteht aus zwei Funktionen:
+
+### Das Einlesen von Daten aus einem bestimmten RSS-Feed
+
+Das Skript verwendet eine rss-parser Biliothek (https://www.npmjs.com/package/rss-parser) zur Umwandlung von RSS-XML-Feeds in JavaScript-Objekte (JSON). Im Anschluss werden die Daten gefiltert und in einer neuen JSON Datei (podcast.json) gespeichert.
   
-- Zum Erstellen automatisch ein Turtle Datei
-Von diesen gefilterten Daten wird ein Turtle Datei erstellt.
+### Automatisches erstellen einer Turtle-Datei
 
-Notiz:
-In Code steht hardgescodede Daten, weil machen Daten nicht automatische durch die Skript erstellt werden. Nachdem die Turtle Datei erstellt hat, muss in Paar Stelle angepasst werden
+Aus den zuvor gefilterten Daten wird eine Turtle-Datei erstellt.
 
-Hier ist ein Konzept von unsere Podcast Spotify Klasse Hierarchie
-https://github.com/cheecko/rss-crawler/blob/master/Podcast_Spotify_Class_Hierarchy.pdf
+Informationen, die nicht aus dem RSS-Feed auslesbar waren wie bspw. Struktur (Prefixes, Schemas wie Schema.org & RDFS) und Wikidata-Daten (Personen-, Organisationsdaten), wurden hartkodiert. Nach 
 
-Hier ist die Turtle Datei
+
+# Serialisierung
+
+Nachdem die Turtle-Datei erstellt wurde, musste diese in Iterationsschleifen angepasst werden.
+- URI für Episode und Show der jeweiligen Podcasts
+
+
+```
+Aufbauschema URI's:
+s_fürShow
+e_fürEpisode
+Die URI's wurden aus den Spotify-Links zusammengesetzt.
+```
+
+
+- HTML-Tags aus der Podcastbeschreibung entfern
+- Personen und Organisationen angepasst 
+
+Turtle-Datei:
 https://github.com/cheecko/rss-crawler/blob/master/podcast.ttl

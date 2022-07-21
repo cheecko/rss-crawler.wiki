@@ -1,6 +1,6 @@
-Um die Suche zu verbessern, haben wir 3 Testfälle erarbeitet.
+Um die Durchsuchbarkeit unseres Knowledge-Graphen zu testen, haben wir 3 Testfälle erarbeitet.
 
-Für alle Abfragen folgende Prefixes:
+Für alle Abfragen werden folgende Prefixes benötigt:
 
 ```
 prefix sc:           <http://purl.org/science/owl/sciencecommons/> 

@@ -28,7 +28,7 @@ Die URI's wurden aus den Spotify-Links zusammengesetzt.
 ```
 
 
-- HTML-Tags aus der Podcastbeschreibung entfern
+- HTML-Tags aus der Podcastbeschreibung entfernt
 - Personen und Organisationen angepasst 
 
 Turtle-Datei:

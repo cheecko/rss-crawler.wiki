@@ -9,15 +9,15 @@ Quelldatenanalyse:
 | Daten | Zuverlässigkeit / stabil | Unzuverlässig | Nutzerabhängige Daten |
 | -------- | -------- | -------- | -------- |
 | Genre |    |   | x |
-| Host:name   | Inhalt   | Inhalt   | Inhalt   |
-| Titel | Inhalt   | Inhalt   | Inhalt   |
-| Language   | Inhalt   | Inhalt   | Inhalt   |
-| Dauer | Inhalt   | Inhalt   | Inhalt   |
-| Beschreibung | Inhalt   | Inhalt   | Inhalt   |
-| PublishingDate | Inhalt   | Inhalt   | Inhalt   |
-| thumbnail | Inhalt   | Inhalt   | Inhalt   |
-| episodenumber | Inhalt   | Inhalt   | Inhalt   |
-| userplans | Inhalt   | Inhalt   | Inhalt   |
-| explizit | Inhalt   | Inhalt   | Inhalt   |
-| markets | Inhalt   | Inhalt   | Inhalt   |
-| Host:alternateName | Inhalt   | Inhalt   | Inhalt   |
+| Host:name   | x |  |  |
+| Titel | x |  |  |
+| Language   | x |  |  |
+| Dauer | x |  |  |
+| Beschreibung |  |  | x |
+| PublishingDate | x |  |  |
+| thumbnail | x |  |  |
+| episodenumber |  | x |  |
+| userplans |  |  | x |
+| explizit | ? |  |  |
+| markets | x |  |  |
+| Host:alternateName | x |  |  |

@@ -16,7 +16,7 @@ prefix orga:         <https://bmake.th-brandenburg.de/orga/>
 ```
 
 
-1. Podcast nach Genre geordnet
+1. Zeige alle Podcast geordnet nach Genre.
 
 
 ```
@@ -28,7 +28,7 @@ SELECT * WHERE {
 ORDER BY ?genre
 ```
 
-2. Neuste Podcastfolge
+2. Welche Podcastepisode ist die aktuellste?
 
 ```
 SELECT ?serName ?epiName ?datum1  
@@ -46,7 +46,7 @@ schema:name ?epiName ;
 }   
 ```
 
-3. Alle Podcasts bis auf True Crime und Familienfreundlich
+3. Welche Podcasts sind nicht "True Crime" & familienfreundlich
 
 ```
 SELECT distinct ?name WHERE { 

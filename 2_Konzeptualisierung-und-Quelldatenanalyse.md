@@ -6,6 +6,8 @@ https://github.com/cheecko/rss-crawler/blob/master/Podcast_Spotify_Class_Hierarc
 
 Quelldatenanalyse:
 
+Daten die aus der Spotify API gezogen werden konnten
+
 | Daten | Zuverlässigkeit / stabil | Unzuverlässig | Nutzerabhängige Daten |
 | -------- | -------- | -------- | -------- |
 | Genre |    |   | x |
@@ -21,3 +23,6 @@ Quelldatenanalyse:
 | explizit | ? |  |  |
 | markets | x |  |  |
 | Host:alternateName | x |  |  |
+
+
+Steven seine Tabelle mit RSS Feed?

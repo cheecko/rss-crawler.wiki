@@ -2,7 +2,7 @@
 Um eine treffsichere Suche zu gestalten, wurde gesammelt, nach welchen Punkten als Nutzer gesucht wird.
 Dabei stellte sich heraus, dass die Kategorien für die Suche eine große Rolle spielt. Kategorien oder Genres bieten den einfachsten Einstieg, um nach Podcasts zu suchen, die möglicherweise zum eigenen Interesse passen.
 
-Umschreiben: Verfolgt man einen bestimmten Creator oder Person, wird diese auch ein Suchkriterium sein (Suche nach dem Host).
+Verfolgt man einen bestimmten Creator oder Person, wird diese auch ein Suchkriterium sein (Suche nach dem Host).
 Vorschlag: Verbunden mit den ersten 2 Kriterien, verfolgen Hörer andere Podcasts eines bestimmten Creators oder Person. Daher wurde das auch als Suchkriterium festgelegt.
 
 # Quelldatenrecherche

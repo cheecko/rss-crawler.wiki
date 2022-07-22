@@ -25,9 +25,9 @@ Die Relationen wurden vollständig mit Schema.org abgedeckt.
 ### Spotify API
 Zu Beginn wurden die Daten aus der Spotify API verwendet, unsere Einschätzung zur Verwendbarkeit der Daten und der Nutzen in der Suche haben wir in folgender Tabelle festgehalten.
 
-| Daten | Zuverlässigkeit / stabil | Unzuverlässig | Nutzerabhängige Daten | Suche|
+| Daten | Zuverlässigkeit / stabil | Unzuverlässig | Nutzerabhängige Daten | Suche |
 | -------- | -------- | -------- | -------- | -------- |
-| Genre |    |   | x |  |
+| Genre |    |   | x | Die Einordnung der Genre-Daten stellen sich als herausfordernd dar. Für die Suche können sie wichtig sein, da bspw. ein Nutzer eher nach einer Thematik als Titel oder Hostnamen sucht. Bei der Einbindung des Podcasts kann der Hochladende selbst entscheiden, in welche Hauptkategorie der Podcast einzuordnen ist. Dazu ist die Auswahl von weiteren drei Unterkategorien möglich. Spotify gibt die Kategorien zwar fest vor, jedoch bringt die Nutzerabhängigkeit eine Unsicherheit mit sich, ob die Kategorie richtig eingeordnet ist für ein präzises Suchergebnis. Die Unsicherheit wird durch das Prüfen durch Spotify im Anschluss allerdings negiert. Aus diesem Grund stellt das Genre (die Hauptkategorie) für die Suche relevante Daten dar. |
 | Host:name   | x |  |  |  |
 | Titel | x |  |  |  |
 | Language   | x |  |  |  |

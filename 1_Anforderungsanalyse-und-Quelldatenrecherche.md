@@ -24,7 +24,9 @@ Daraus ergab sich allerdings auch die Erkenntnis: Spotify zieht die Informatione
 ### 4. RSS-Feed
 `_**Insert Erklärung RSS Feed **_`
 
+Ein Großteil der Podcasts wird durch externe Anbieter gehostet wie z.B. [Podigee](https://www.podigee.com/de/blog/was-ist-ein-podcast/) und dadurch ein RSS-Feed erstellt, der in anderen Anwendungen wie Spotify eingebunden werden kann. Diese sind öffentlich abrufbar. Anders verhält es sich mit Podcasts, die Spotify-exklusiv sind. Hier ist der RSS-Feed nicht öffentlich zugänglich.
+
 ### 5. Vokabulare
-schema.org
-wikidata
-etc
+Es wurde ebenfalls nach mögliche Vokabularen gesucht, die für das Faktennetz und die folgende Serialisierung genutzt werden können. 
+Dafür wurden [schema.org](https://schema.org) sowie [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page) genutzt.
+

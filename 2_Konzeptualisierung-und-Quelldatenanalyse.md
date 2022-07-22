@@ -22,7 +22,7 @@ Die Relationen wurden vollständig mit Schema.org abgedeckt.
 
 
 # Quelldatenanalyse
-
+### Spotify API
 Zu Beginn wurden die Daten aus der Spotify API verwendet, unsere Einschätzung zur Verwendbarkeit der Daten und der Nutzen in der Suche haben wir in folgender Tabelle festgehalten.
 
 | Daten | Zuverlässigkeit / stabil | Unzuverlässig | Nutzerabhängige Daten | Suche|
@@ -41,5 +41,6 @@ Zu Beginn wurden die Daten aus der Spotify API verwendet, unsere Einschätzung z
 | markets | x |  |  | Spotify gibt in der Datenabfrage eine Liste an Ländern aus, in den ein Podcast verfügbar ist. Das kann ebenfalls die Suchergebnisse beeinflussen. |
 | Host:alternateName | x |  |  |  |
 
-Im Verlauf hat sich herausgestellt, das alle Streaminganbieter auf den RSS-Feed der einzelnen Podcastanbieter zugreifen. Da diese Daten vollständig und von der Ursprungsquelle gepflegt werden. Wurde diese Quelle als vertrauenswürdig und Zuverlässig eingestuft. Ab diesem Punkt wurden die DAten aus dem RSS-Feed genutzt.
+### RSS-Feed
+Im Verlauf hat sich herausgestellt, das alle Streaminganbieter auf den RSS-Feed der einzelnen Podcastanbieter zugreifen. Da diese Daten vollständig und von der Ursprungsquelle gepflegt werden, wurde diese Quelle als vertrauenswürdig und zuverlässig eingestuft. Ab diesem Punkt wurden die Daten aus dem RSS-Feed genutzt.
  

@@ -1,3 +1,4 @@
+Die Turtle-Datei wurde auf den Fuseki-Server geladen, unter Spotify_new können die Abfragen genutzt werden.
 Um die Durchsuchbarkeit unseres Knowledge-Graphen zu testen, haben wir 3 Testfälle erarbeitet.
 
 Für alle Abfragen werden folgende Prefixes benötigt:

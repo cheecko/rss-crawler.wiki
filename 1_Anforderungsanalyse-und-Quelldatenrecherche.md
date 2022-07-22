@@ -1,5 +1,8 @@
 # Anforderung
-- Suche ordentlich gestalten
+Um eine treffsichere Suche zu gestalten, wurde gesammelt, nach welchen Punkten als Nutzer gesucht wird.
+Dabei stellte sich heraus, dass die Kategorien für die Suche eine große Rolle spielt. Kategorien oder Genres bieten den einfachsten Einstieg, um nach Podcasts zu suchen, die möglicherweise zum eigenen Interesse passen.
+
+Umschreiben: Verfolgt man einen bestimmten Creator oder Person, wird diese auch ein Suchkriterium sein (Suche nach dem Host).
 
 
 # Quelldatenrecherche
@@ -19,6 +22,7 @@ Das Datenset wurde angefragt, da es neben Audiodaten auch Themen- sowie Struktur
 
 ### 3. Spotify
 Als weiterer Anhaltspunkt wurde getestet, wie die Veröffentlichung eines Podcasts ins Spotify abläuft. Daraus ergab sich, dass Podcasts mittels eines RSS-Feeds bei Spotify veröffentlicht werden. Der Nutzer vergibt im Anschluss Informationen zum Podcast wie etwa Kategorien des Podcasts. Es können bis zu drei Kategorien gewählt werden, wobei der Podcast nicht sofort veröffentlicht wird. Laut Spotify werden die eingegeben Daten zuerst von einem Team geprüft, bevor eine Freischaltung erfolgt.
+
 Daraus ergab sich allerdings auch die Erkenntnis: Spotify zieht die Informationen zum Podcast direkt aus dem RSS-Feed.
 
 ### 4. RSS-Feed

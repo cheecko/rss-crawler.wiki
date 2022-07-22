@@ -11,7 +11,7 @@ Das Skript verwendet eine rss-parser Biliothek (https://www.npmjs.com/package/rs
 
 Aus den zuvor gefilterten Daten wurde eine Turtle-Datei erstellt.
 
-Informationen, die nicht aus dem RSS-Feed auslesbar waren wie bspw. Struktur (Prefixes, Schemas wie Schema.org & RDFS) und Wikidata-Daten (Personen-, Organisationsdaten), wurden hartkodiert. Nach 
+Informationen, die nicht aus dem RSS-Feed auslesbar waren wie bspw. Struktur (Prefixes, Schemas wie Schema.org & RDFS) und Wikidata-Daten (Personen-, Organisationsdaten), wurden hartkodiert. 
 
 
 # Serialisierung

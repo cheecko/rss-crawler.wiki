@@ -20,7 +20,7 @@ Als weiterer Anhaltspunkt wurde getestet, wie die Veröffentlichung eines Podcas
 Daraus ergab sich allerdings auch die Erkenntnis: Spotify zieht die Informationen zum Podcast direkt aus dem RSS-Feed.
 
 ### 4. RSS-Feed
-`_**Insert Erklärung RSS Feed **_`
+`_** RSS is a Web content syndication format. Its name is an acronym for Really Simple Syndication. RSS is a dialect of XML. All RSS files must conform to the XML 1.0 [specification](http://www.w3.org/TR/REC-xml), as published on the World Wide Web Consortium (W3C) website. **_`
 
 Ein Großteil der Podcasts wird durch externe Anbieter gehostet wie z.B. [Podigee](https://www.podigee.com/de/blog/was-ist-ein-podcast/) und dadurch ein RSS-Feed erstellt, der in anderen Anwendungen wie Spotify eingebunden werden kann. Diese sind öffentlich abrufbar. Anders verhält es sich mit Podcasts, die Spotify-exklusiv sind. Hier ist der RSS-Feed nicht öffentlich zugänglich.
 

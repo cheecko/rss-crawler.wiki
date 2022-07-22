@@ -23,7 +23,8 @@ Daraus ergab sich allerdings auch die Erkenntnis: Spotify zieht die Informatione
 ```
 "RSS is a Web content syndication format. 
 Its name is an acronym for Really Simple Syndication. RSS is a dialect of XML. 
-All RSS files must conform to the XML 1.0 [specification](http://www.w3.org/TR/REC-xml), as published on the World Wide Web Consortium (W3C) website." 
+All RSS files must conform to the XML 1.0 [specification](http://www.w3.org/TR/REC-xml), 
+as published on the World Wide Web Consortium (W3C) website." 
 Quelle: https://www.rssboard.org/rss-specification, Stand 22.07.2022, 15:12
 ```
 

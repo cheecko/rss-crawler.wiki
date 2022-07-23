@@ -1,7 +1,7 @@
 # Datentransformation
-Für die Transformation der Daten wurde uns die Umsetzung freigestellt. Eine Empfehlung war die Textkettenfunktion in Excel, die wir auch zu Anfang in betracht gezogen haben. Die Daten konnten idealerweise aus den RSS-Feed ausgelesen werden. Dieser liegt im XML Format vor, welches von Maschinen und Menschen sehr gut lesbar ist und für den Austausch strukturierter Daten genutzt wird.
+Für die Transformation der Daten wurde uns die Umsetzung freigestellt. Eine Empfehlung war die Textkettenfunktion in Excel, die wir auch zu Anfang in betracht gezogen haben. Die Daten konnten idealerweise aus den RSS-Feed ausgelesen werden. Dieser liegt im XML Format vor, welches von Maschinen und Menschen sehr gut lesbar ist und für den Austausch strukturierter Daten genutzt wird. Daher haben wir uns entschieden, ein Skript zu schreiben, welches automatisiert alle benötigten Daten ausliest und im Nachhinein als ttl-Datei ausgibt.
  
-Das Skript besteht aus zwei Funktionen:
+Das Skript besteht grundlegend aus zwei Funktionen:
 
 ### Das Einlesen von Daten aus einem bestimmten RSS-Feed
 
@@ -16,7 +16,8 @@ Informationen, die nicht aus dem RSS-Feed auslesbar waren wie bspw. Struktur (Pr
 
 # Serialisierung
 
-Nachdem die Turtle-Datei erstellt wurde, musste diese in Iterationsschleifen angepasst werden.
+Nachdem die Turtle-Datei erstellt wurde, musste diese in Iterationsschleifen angepasst werden. Folgende Unstimmigkeiten wurden im Nachgang angepasst:
+
 - URI für Episode und Show der jeweiligen Podcasts
 
 Hatte ein Podcast (PodcastSeries) bereits einen WikiData-Eintrag, wurde als URI die QID von WikiData genutzt. Lag dieser Fall nicht vor, wurde aus die URI aus dem Spotify-Link generiert, indem nach /show/ abgeschnitten wurde.
@@ -50,7 +51,7 @@ Für die Vergabe der URIs an Personen und Organisationen wurden proprietäre Pr�
 @prefix orga:         <https://bmake.th-brandenburg.de/orga/> .
 ```
 
-Ähnlich zu den Podcasts wurde geprüft, ob die Person einen WikiData-Eintrag hat. Falls das zutraf, wurde die entsprechende QUID händisch nachgepflegt.
+Ähnlich zu den Podcasts wurde geprüft, ob die Person einen WikiData-Eintrag hat. Falls das zutraf, wurde die entsprechende QID händisch nachgepflegt.
 
 In allen anderen Fällen wurde eine eigene URI vergeben. 
 
@@ -63,7 +64,7 @@ URI: pers:VornameNachname
 Ursprünglich war angedacht die Episodennummer aus dem RSS-Feed zu lesen. Dies war allerdings nicht möglich, da die Episodennummer in manchen Fällen zu Beginn des Episodentitels oder nicht aufgeführt waren. 
 Dazu war die Benennung nicht konsistent, manche Podcasts starteten mit #0 und andere mit #1.
 
-Eine weitere Überlegung war die Episodennummern aus Spotify händisch zu pflegen, allerdings sind diese ebenfalls nicht ablesbar und hätten manuell gezählt werden müssen. Aus diesem Grund wurde entschieden, die Episodennummer nicht zu integrieren und stattdessen mit dem Erscheinungsdatum zu arbeiten. 
+Eine weitere Überlegung war, die Episodennummern aus Spotify händisch zu pflegen, allerdings sind diese ebenfalls nicht ablesbar und hätten manuell gezählt werden müssen. Aus diesem Grund wurde entschieden, die Episodennummer nicht zu integrieren und stattdessen mit dem Erscheinungsdatum zu arbeiten. 
 
 
 Die Ergebnisse sind in der folgenden Turtle-Datei zu finden:

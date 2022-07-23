@@ -7,4 +7,4 @@ In unseren Projekt lag der Fokus auf Spotify. Alle Teammitglieder nutzen es rege
 
 Ziel des Projektes war es daher die **Suche nach Podcasts in Spotify zu verbessern**. 
 
-Die Ergebnisse und vorgehensweisen werden in diesem Wiki aufgearbeitet.
+Die Ergebnisse und Vorgehensweisen werden in diesem Wiki aufgearbeitet.

@@ -58,5 +58,13 @@ In allen anderen Fällen wurde eine eigene URI vergeben.
 URI: pers:VornameNachname
 ```
 
+- Pflege der Episodennummer
+
+Ursprünglich war angedacht die Episodennummer aus dem RSS-Feed zu lesen. Dies war allerdings nicht möglich, da die Episodennummer in manchen Fällen zu Beginn des Episodentitels oder nicht aufgeführt waren. 
+Dazu war die Benennung nicht konsistent, manche Podcasts starteten mit #0 und andere mit #1.
+
+Eine weitere Überlegung war die Episodennummern aus Spotify händisch zu pflegen, allerdings sind diese ebenfalls nicht ablesbar und hätten manuell gezählt werden müssen. Aus diesem Grund wurde entschieden, die Episodennummer nicht zu integrieren und stattdessen mit dem Erscheinungsdatum zu arbeiten. 
+
+
 Die Ergebnisse sind in der folgenden Turtle-Datei zu finden:
 https://github.com/cheecko/rss-crawler/blob/master/podcast.ttl

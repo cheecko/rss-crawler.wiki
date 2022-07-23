@@ -1,4 +1,4 @@
-### Domäne Podcast
+### Projekt SoSe 2022
 
 Das Projekt enstand im Sommersemester 2022 für den Kurs Enterprise Knowledge Engineering an der Technische Hochschule Brandenburg.
 Dort hatten wir die Aufgabe an einem selbstgewählten Thema, ein Wissensnetz aufzubauen und dieses mittels der gelernten Methoden anzureichern, um zum Schluss anhand von Abfragen ein Ziel zu erreichen.

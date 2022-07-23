@@ -16,6 +16,9 @@ Informationen, die nicht aus dem RSS-Feed auslesbar waren wie bspw. Struktur (Pr
 
 # Serialisierung
 
+Für 
+
+
 Nachdem die Turtle-Datei erstellt wurde, musste diese in Iterationsschleifen angepasst werden.
 - URI für Episode und Show der jeweiligen Podcasts
 

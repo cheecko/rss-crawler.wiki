@@ -4,7 +4,7 @@ Das Wissensnetz wurde aufgebaut und in Iterationsschleifen immer weiter verfeine
 
 1. Vokabulare
 
-Für die Modellierung der Klassenhierarchie wurden die Vokabulare Schema.org, rdf, skos und [owl] verwendet. Für proprietäre Klassen und Relationen wurde die Domäne bmake.de/spotify angelegt.
+Für die Modellierung der Klassenhierarchie wurden die Vokabulare Schema.org, rdf und skos verwendet. Für proprietäre Klassen und Relationen wurde die Domäne bmake.de/spotify angelegt.
 
 2. Klassen
  

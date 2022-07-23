@@ -16,9 +16,6 @@ Informationen, die nicht aus dem RSS-Feed auslesbar waren wie bspw. Struktur (Pr
 
 # Serialisierung
 
-Für 
-
-
 Nachdem die Turtle-Datei erstellt wurde, musste diese in Iterationsschleifen angepasst werden.
 - URI für Episode und Show der jeweiligen Podcasts
 
@@ -45,6 +42,13 @@ URI: e_8ae5a4d2308f445f
 Einige Beschreibungen in den RSS-Feeds enthielten HTML-Tags, die zuerst in die Turtle-Datei mit überführt wurden. Das wurde mittels einer Anpassung im Code bereinigt. Die HTML-Tags werden nicht länger übernommen.
 
 - Personen und Organisationen angepasst 
+
+Für die Vergabe der URIs an Personen und Organisationen wurden proprietäre Präfixes angelegt, da nicht alle über WikiData oder DBpedia abgedeckt wurden:
+
+```
+@prefix pers:         <https://bmake.th-brandenburg.de/pers/> .
+@prefix orga:         <https://bmake.th-brandenburg.de/orga/> .
+```
 
 Ähnlich zu den Podcasts wurde geprüft, ob die Person einen WikiData-Eintrag hat. Falls das zutraf, wurde die entsprechende QUID händisch nachgepflegt.
 

@@ -38,9 +38,11 @@ URI: e_8ae5a4d2308f445f
 
 
 - HTML-Tags aus der Podcastbeschreibung entfernt
+
 Einige Beschreibungen in den RSS-Feeds enthielten HTML-Tags, die zuerst in die Turtle-Datei mit überführt wurden. Das wurde mittels einer Anpassung im Code bereinigt. Die HTML-Tags werden nicht länger übernommen.
 
 - Personen und Organisationen angepasst 
+
 Ähnlich zu den Podcasts wurde geprüft, ob die Person einen WikiData-Eintrag hat. Falls das zutraf, wurde die entsprechende QUID händisch nachgepflegt.
 
 In allen anderen Fällen wurden eigene URI vergeben. 
@@ -49,5 +51,5 @@ In allen anderen Fällen wurden eigene URI vergeben.
 URI: pers:VornameNachname
 ```
 
-Turtle-Datei:
+Die Ergebnisse sind in der folgenden Turtle-Datei zu finden:
 https://github.com/cheecko/rss-crawler/blob/master/podcast.ttl

@@ -28,6 +28,7 @@ SELECT * WHERE {
 }  
 ORDER BY ?genre
 ```
+![](https://github.com/cheecko/rss-crawler/blob/master/Genre.png)
 
 2. Welche Podcastepisode ist die aktuellste?
 
@@ -46,6 +47,7 @@ schema:name ?epiName ;
   ?isPartOf schema:name ?serName .   
 }   
 ```
+![](https://github.com/cheecko/rss-crawler/blob/master/AktuellsteFolge.png)
 
 3. Welche Podcasts sind nicht "True Crime" & familienfreundlich
 
@@ -58,3 +60,4 @@ SELECT distinct ?name WHERE {
     FILTER(?genre !=  "True Crime" && ?friendly = "true"^^xsd:boolean)  
 } 
 ```
+![](https://github.com/cheecko/rss-crawler/blob/master/Familyfriendly.png)

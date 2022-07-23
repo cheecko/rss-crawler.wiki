@@ -61,3 +61,5 @@ SELECT distinct ?name WHERE {
 } 
 ```
 ![](https://github.com/cheecko/rss-crawler/blob/master/Familyfriendly.png)
+
+Da pro Podcasts 2-3 Genres bzw. Kategorien gepflegt wurden, kommt es dazu, dass in dieser Abfrage Podcast, die True Crime sind, dennoch aufgeführt werden, da sie noch weitere Kategorien haben wie z.B. "History". 

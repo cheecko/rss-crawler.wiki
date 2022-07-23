@@ -2,13 +2,12 @@
 Um eine treffsichere Suche zu gestalten, wurde gesammelt, nach welchen Punkten als Nutzer gesucht wird.
 Dabei stellte sich heraus, dass die Kategorien für die Suche eine große Rolle spielt. Kategorien oder Genres bieten den einfachsten Einstieg, um nach Podcasts zu suchen, die möglicherweise zum eigenen Interesse passen.
 
-Verfolgt man einen bestimmten Creator oder Person, wird diese auch ein Suchkriterium sein (Suche nach dem Host).
-Vorschlag: Verbunden mit den ersten 2 Kriterien, verfolgen Hörer andere Podcasts eines bestimmten Creators oder Person. Daher wurde das auch als Suchkriterium festgelegt.
+Verbunden mit dem ersten Kriterium, verfolgen Hörer andere Podcasts eines bestimmten Creators oder Person. Daher wurde das auch als Suchkriterium festgelegt.
 
 # Quelldatenrecherche
 
 ### 1. Spotify API
-Ausgangspunkt der Quelldatenrecherche war die öffentlich zugängliche [Spotify API](https://developer.spotify.com/documentation/web-api/reference/#/). Hierüber konnten die Daten u.A. zu Titel, Hosts und Dauer von Shows als auch Episoden abgerufen werden. Daher bot die API zu Beginn die Grundlagen für die Quelldaten.
+Ausgangspunkt der Quelldatenrecherche war die öffentlich zugängliche [Spotify API](https://developer.spotify.com/documentation/web-api/reference/#/). Hierüber konnten die Daten u.a. zu Titel, Hosts und Dauer von Shows als auch Episoden abgerufen werden. Daher bot die API zu Beginn die Grundlagen für die Quelldaten.
 
 ### 2. Podcasts Dataset
 Eine weitere Möglichkeiten für den Bezug von Daten bot folgendes Dataset mit über 100.000 Podcastepisoden: https://podcastsdataset.byspotify.com 

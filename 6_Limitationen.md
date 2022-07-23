@@ -13,3 +13,5 @@ Die RSS-Feeds sind zum größten Teil ähnlich gestaltet. Allerdings kam es vor,
 Das größte Problem zeigte sich hinsichtlich der Kategorien. Diese waren zu Beginn als wichtige Anforderung für die Suche definiert worden. Allerdings sind die Genres bzw. Kategorien ebenfalls abhängig von der Plattform, über die der Podcast gehostet und im Anschluss veröffentlicht wird, unterschiedlich. 
 Bei manchen Anbietern ist es möglich zu einer Überkategorie noch Unterkategorien zu wählen, dies ist dann im RSS-Feed gepflegt. Teilweise doppeln sich dadurch auch Oberkategorien, die dann im Anschluss in der Turtle-Datei bereinigt werden mussten. 
 
+
+

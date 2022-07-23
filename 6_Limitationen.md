@@ -1,8 +1,8 @@
-Einleitungssatz
+Im Laufe des Projektes ergaben sich neben den bereits in den einzelnen Absätzen zuvor erwähnten Herausforderung weitere Limitationen.
 
 ### Datenqualität
-Die Qualität innerhalb der RSS-Feed unterschied sich teilweise immens. Da die Inhalte vom jeweiligen Creator gefüllt werden und es keine genauen Vorgaben gibt, unterscheiden sich Titel oder Beschreibungen in Aufbau und Inhalt. 
-So wechselten in einem Podcast die Titel zwischen Aufführung der Episodennummer zu Beginn und dem puren Titel. 
+Die Qualität innerhalb der RSS-Feed unterschied sich teilweise immens. Da die Inhalte vom jeweiligen Creator gefüllt werden und es keine genauen Vorgaben gibt, unterscheiden sich Titel oder Beschreibungen in Aufbau und Inhalt. So wechselten in einem Podcast die Titel zwischen Aufführung der Episodennummer zu Beginn und dem puren Titel. 
+Weiterhin ist die Konsistenz innerhalb eies Podcasts nicht immer gegeben. Gab es in einem Podcast zu Beginn im Folgentitel die Beschreibung "Folge X - Titel" wechselte es später zu "#X - Titel".
 
 Manche Titel der Shows führten z.B. zugleich auch die Hosts mit auf. 
 

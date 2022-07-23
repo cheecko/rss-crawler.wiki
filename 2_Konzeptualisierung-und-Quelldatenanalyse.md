@@ -1,5 +1,5 @@
 # Konzeptualisierung
-Der erste Schritt war es, die passenden Vokabulare für unser Wissensnetz zu eruieren. Dazu wurde schema.org durchsucht und erstmal gesammelt.
+Der erste Schritt war es, die passenden Vokabulare für unser Wissensnetz zu eruieren. Dazu wurde schema.org durchsucht und erstmal eine willkürliche Sammlung von Vokabularen angelegt.
 Das Wissensnetz wurde aufgebaut und in Iterationsschleifen immer weiter verfeinert. Das letzte und aktuellste Konzept finden Sie unter folgendem Link: https://github.com/cheecko/rss-crawler/blob/master/Podcast_Spotify_Class_Hierarchy.pdf .
 
 Dieses Wissensnetz wurde ebenfalls serialisiert: https://github.com/cheecko/rss-crawler/blob/master/spotify_hierachy.ttl

@@ -19,12 +19,21 @@ Informationen, die nicht aus dem RSS-Feed auslesbar waren wie bspw. Struktur (Pr
 Nachdem die Turtle-Datei erstellt wurde, musste diese in Iterationsschleifen angepasst werden.
 - URI für Episode und Show der jeweiligen Podcasts
 
+Hatte ein Podcast (PodcastSeries) bereits einen WikiData-Eintrag, wurde als URI die QID von WikiData genutzt. Lag dieser Fall nicht vor, wurde aus die URI aus dem Spotify-Link generiert, indem nach /show/ abgeschnitten wurde.
 
 ```
-Aufbauschema URI's:
-s_fürShow
-e_fürEpisode
-Die URI's wurden aus den Spotify-Links zusammengesetzt.
+Beispiel:
+"spotifyUrl": "https://open.spotify.com/show/5ZW8phuJoLC1go6GoHhY2x",
+URI: s_5ZW8phuJoLC1go6GoHhY2x
+```
+
+Die Episoden (PodcastEpisode) hatten keine eigenen WikiData-Einträge. Daher wurde nach dem gleichen Schema wie zuvor eine URI für jede Episode händisch generiert.
+Allerdings wurde aufgrund der Länge des Links erst nach dem "=" abgeschnitten und für die URI genutzt.
+
+```
+Beispiel:
+"spotifyUrl": "https://open.spotify.com/episode/10LD1wyUKjhtVy29XKgWe3?si=8ae5a4d2308f445f",
+URI: e_8ae5a4d2308f445f
 ```
 
 

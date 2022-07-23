@@ -52,7 +52,7 @@ Für die Vergabe der URIs an Personen und Organisationen wurden proprietäre Pr�
 
 Ähnlich zu den Podcasts wurde geprüft, ob die Person einen WikiData-Eintrag hat. Falls das zutraf, wurde die entsprechende QUID händisch nachgepflegt.
 
-In allen anderen Fällen wurden eigene URI vergeben. 
+In allen anderen Fällen wurde eine eigene URI vergeben. 
 
 ```
 URI: pers:VornameNachname
